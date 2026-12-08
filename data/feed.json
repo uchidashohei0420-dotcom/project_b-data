@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-07T17:54:08.994970+00:00",
+  "generated_at": "2026-12-08T09:02:24.089066+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:8e5c8a61435a83e2",
+      "type": "goods",
+      "source_type": "ec",
+      "source_name": "知育玩具・おもちゃ通販 トライブ",
+      "title": "あたしンち ぬいぐるみ 選べる 2点 セット",
+      "url": "https://item.rakuten.co.jp/thrive/ata-nuiset/?rafcid=wsc_i_is_ea6a0751-2f9a-4552-bec1-e92701763ea7",
+      "collected_at": "2026-12-08T09:02:24.089066+00:00",
+      "description": null,
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/thrive/cabinet/doll/set/ata-nuiset.jpg?_ex=128x128",
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": 3564,
+      "release_date": null,
+      "purchase_url": "https://item.rakuten.co.jp/thrive/ata-nuiset/?rafcid=wsc_i_is_ea6a0751-2f9a-4552-bec1-e92701763ea7",
+      "raw_snippet": null
+    },
+    {
+      "id": "sha256:c90fc761a5feaabe",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@twmiliebe(X検索: あたしンち)",
+      "title": "あたしンち　ランダムフィギュアキーホルダー　交換\n\n【譲】しみちゃん\n\n【求】  みかん、ユズヒコ、母 &gt; 父\n\n郵送での交換希望📮\nお気軽にお声掛けくだ",
+      "url": "https://x.com/twmiliebe/status/2128854962600059346",
+      "collected_at": "2026-12-08T09:02:24.089066+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "あたしンち　ランダムフィギュアキーホルダー　交換\n\n【譲】しみちゃん\n\n【求】  みかん、ユズヒコ、母 &gt; 父\n\n郵送での交換希望📮\nお気軽にお声掛けください！ https://t.co/PFXQgJaQNo"
+    },
     {
       "id": "sha256:8e77eb5acb7bc7f7",
       "type": "goods",
@@ -3367,40 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "note連載「月イチあたしンち」\n\nみかんも、これやってます😊\nhttps://t.co/4Y82LCNsg7"
-    },
-    {
-      "id": "sha256:1d60b026fb26356e",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@atashinchi_new",
-      "title": "ショップぬい「あたしンち」シリーズ😊\nちょうど欠品が補充されて、商品充実してます😊\nよろしければ〜\n\nhttps://t.co/AdobT3z7rU",
-      "url": "https://x.com/atashinchi_new/status/2116835797840351418",
-      "collected_at": "2026-11-01T12:20:22.850487+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "ショップぬい「あたしンち」シリーズ😊\nちょうど欠品が補充されて、商品充実してます😊\nよろしければ〜\n\nhttps://t.co/AdobT3z7rU"
-    },
-    {
-      "id": "sha256:f6be401a405f5eff",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@atashinchi_new",
-      "title": "姉弟😊",
-      "url": "https://x.com/atashinchi_new/status/2116835428326334876",
-      "collected_at": "2026-11-01T12:20:22.850487+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "姉弟😊"
     }
   ]
 }
