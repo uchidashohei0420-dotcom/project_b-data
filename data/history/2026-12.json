@@ -1528,5 +1528,22 @@
     "release_date": null,
     "purchase_url": null,
     "raw_snippet": "たまに起こるシュールな現象😳\nこういうことないですか？ \n\n#あたしンちフル （13巻no.8） https://t.co/IYHAL8DtWq"
+  },
+  {
+    "id": "sha256:4d4bfcfc3a28d680",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@atashinchi_new",
+    "title": "母は、言語化が上手くない😊 https://t.co/QEnHpQEDwS",
+    "url": "https://x.com/atashinchi_new/status/2130568795660169694",
+    "collected_at": "2026-12-09T08:37:21.348240+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "母は、言語化が上手くない😊 https://t.co/QEnHpQEDwS"
   }
 ]
