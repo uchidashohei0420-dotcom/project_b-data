@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-10T01:58:15.690595+00:00",
+  "generated_at": "2026-12-10T21:38:22.531739+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:d1d46a3ca622a339",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@atashinchi_new",
+      "title": "みなさん、ごいっしょに。 https://t.co/yqVEVYVyQB",
+      "url": "https://x.com/atashinchi_new/status/2130855870393463110",
+      "collected_at": "2026-12-10T21:38:22.531739+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "みなさん、ごいっしょに。 https://t.co/yqVEVYVyQB"
+    },
+    {
+      "id": "sha256:580ec482254f1936",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@kazumihwks(X検索: あたしンち)",
+      "title": "あたしンち母のなりすましで潜ってます、話した方よろしく https://t.co/sTBK2TCtFL",
+      "url": "https://x.com/kazumihwks/status/2130933526577262821",
+      "collected_at": "2026-12-10T21:38:22.531739+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "あたしンち母のなりすましで潜ってます、話した方よろしく https://t.co/sTBK2TCtFL"
+    },
     {
       "id": "sha256:e3ffd084a8f830f5",
       "type": "news",
@@ -3367,40 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "#あたしンち × #ミツカン\nオリジナルコラボアニメ公開🍊✨\n\nユズ、深夜の男飯「ゆず香る 釜揚げしらす丼」編 \n▼視聴はこちら\nhttps://t.co/wKBBEQyTCa\n\nゆず香る釜揚げしらす丼は、\n深夜飯なのに箸が止まらないっ🍚🥢\n\nぜひ作ってみてね😋\n#PR #ミツカン #かおりの蔵 https://t.co/GnNSWN1Amv"
-    },
-    {
-      "id": "sha256:efad080322cd05cb",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@atashinchi_new",
-      "title": "♥️♥️🙏",
-      "url": "https://x.com/atashinchi_new/status/2118222152638116350",
-      "collected_at": "2026-11-05T13:43:16.426809+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "♥️♥️🙏"
-    },
-    {
-      "id": "sha256:2cb2d1fa0ddd3df3",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@atashinchi_new",
-      "title": "AERAデジタル連載「タテ読みあたしンち」\n今月は、ユズヒコが、母に論破されます😊\n\nhttps://t.co/AM1QHMPd28",
-      "url": "https://x.com/atashinchi_new/status/2117575403674165408",
-      "collected_at": "2026-11-03T13:16:47.956994+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "AERAデジタル連載「タテ読みあたしンち」\n今月は、ユズヒコが、母に論破されます😊\n\nhttps://t.co/AM1QHMPd28"
     }
   ]
 }

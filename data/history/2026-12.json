@@ -1562,5 +1562,39 @@
     "release_date": null,
     "purchase_url": null,
     "raw_snippet": "お酒を飲んだら、終了ですよ😊\n\n「あたしンちSUPER①巻」\nhttps://t.co/FqjEfJmtWv https://t.co/Tr4mY0XXkI"
+  },
+  {
+    "id": "sha256:d1d46a3ca622a339",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@atashinchi_new",
+    "title": "みなさん、ごいっしょに。 https://t.co/yqVEVYVyQB",
+    "url": "https://x.com/atashinchi_new/status/2130855870393463110",
+    "collected_at": "2026-12-10T21:38:22.531739+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "みなさん、ごいっしょに。 https://t.co/yqVEVYVyQB"
+  },
+  {
+    "id": "sha256:580ec482254f1936",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@kazumihwks(X検索: あたしンち)",
+    "title": "あたしンち母のなりすましで潜ってます、話した方よろしく https://t.co/sTBK2TCtFL",
+    "url": "https://x.com/kazumihwks/status/2130933526577262821",
+    "collected_at": "2026-12-10T21:38:22.531739+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "あたしンち母のなりすましで潜ってます、話した方よろしく https://t.co/sTBK2TCtFL"
   }
 ]
