@@ -1545,5 +1545,22 @@
     "release_date": null,
     "purchase_url": null,
     "raw_snippet": "母は、言語化が上手くない😊 https://t.co/QEnHpQEDwS"
+  },
+  {
+    "id": "sha256:e3ffd084a8f830f5",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@atashinchi_new",
+    "title": "お酒を飲んだら、終了ですよ😊\n\n「あたしンちSUPER①巻」\nhttps://t.co/FqjEfJmtWv https://t.co/Tr4mY0XXkI",
+    "url": "https://x.com/atashinchi_new/status/1801904221278904626",
+    "collected_at": "2026-12-10T01:58:15.690595+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "お酒を飲んだら、終了ですよ😊\n\n「あたしンちSUPER①巻」\nhttps://t.co/FqjEfJmtWv https://t.co/Tr4mY0XXkI"
   }
 ]

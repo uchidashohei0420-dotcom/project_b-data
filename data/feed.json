@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-09T08:37:21.348240+00:00",
+  "generated_at": "2026-12-10T01:58:15.690595+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:e3ffd084a8f830f5",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@atashinchi_new",
+      "title": "お酒を飲んだら、終了ですよ😊\n\n「あたしンちSUPER①巻」\nhttps://t.co/FqjEfJmtWv https://t.co/Tr4mY0XXkI",
+      "url": "https://x.com/atashinchi_new/status/1801904221278904626",
+      "collected_at": "2026-12-10T01:58:15.690595+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "お酒を飲んだら、終了ですよ😊\n\n「あたしンちSUPER①巻」\nhttps://t.co/FqjEfJmtWv https://t.co/Tr4mY0XXkI"
+    },
     {
       "id": "sha256:4d4bfcfc3a28d680",
       "type": "news",
@@ -3384,23 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "AERAデジタル連載「タテ読みあたしンち」\n今月は、ユズヒコが、母に論破されます😊\n\nhttps://t.co/AM1QHMPd28"
-    },
-    {
-      "id": "sha256:93edc97929d5406d",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@atashinchi_new",
-      "title": "松岡茉優さんが、本屋さんでお買い物。「あたしンち」の話もたくさん😭😭🙏🙏🙏😭😭\n\n【松岡茉優】大好きな本屋でテンションMAX！頭の中を覗き見するお買い物に密着ッ",
-      "url": "https://x.com/atashinchi_new/status/2117557636183076974",
-      "collected_at": "2026-11-03T13:16:47.956994+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "松岡茉優さんが、本屋さんでお買い物。「あたしンち」の話もたくさん😭😭🙏🙏🙏😭😭\n\n【松岡茉優】大好きな本屋でテンションMAX！頭の中を覗き見するお買い物に密着ッ！【男ともだち】\nhttps://t.co/LMD5SmYNXi"
     }
   ]
 }
