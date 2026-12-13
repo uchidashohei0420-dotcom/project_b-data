@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-12T12:59:34.043283+00:00",
+  "checked_at": "2026-12-13T10:50:54.007691+00:00",
   "sources": {
     "official_keraeiko": {
-      "count": 12,
-      "ok": true,
-      "error": null
+      "count": 0,
+      "ok": false,
+      "error": "failed to fetch https://keraeiko.com/category/topics: HTTPSConnectionPool(host='keraeiko.com', port=443): Max retries exceeded with url: /category/topics (Caused by ConnectTimeoutError(<HTTPSConnection(host='keraeiko.com', port=443) at 0x768852adeff0>, 'Connection to keraeiko.com timed out. (connect timeout=15)'))"
     },
     "ec_rakuten": {
       "count": 30,
