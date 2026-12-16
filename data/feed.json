@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-15T17:44:09.858598+00:00",
+  "generated_at": "2026-12-16T10:36:34.265174+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:c301b725931fb8a2",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@PRTIMES_ETM(X検索: あたしンち)",
+      "title": "新年も“タチバナ家”の笑いあふれる日常を！『あたしンちNEXT』待望の新エピソードが登場2027年1月1日（金）よりABE... https://t.co/mq",
+      "url": "https://x.com/PRTIMES_ETM/status/2133134320609214939",
+      "collected_at": "2026-12-16T10:36:34.265174+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "新年も“タチバナ家”の笑いあふれる日常を！『あたしンちNEXT』待望の新エピソードが登場2027年1月1日（金）よりABE... https://t.co/mqqp31IK0H"
+    },
+    {
+      "id": "sha256:531b585e78f5806c",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@Anime_ABEMA(X検索: あたしンち)",
+      "title": "🌹2027年もアベマで #あたしンち🌹\n\n◆❖◇❖◆◆❖◇❖◆◆❖◇❖◆\n   　『あたしンちNEXT』新作\n   ＼ABEMAで無料配信決定！／\n🔗https",
+      "url": "https://x.com/Anime_ABEMA/status/2133125235734102302",
+      "collected_at": "2026-12-16T10:36:34.265174+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "🌹2027年もアベマで #あたしンち🌹\n\n◆❖◇❖◆◆❖◇❖◆◆❖◇❖◆\n   　『あたしンちNEXT』新作\n   ＼ABEMAで無料配信決定！／\n🔗https://t.co/pW2Lc4NuRs\n◆❖◇❖◆◆❖◇❖◆◆❖◇❖◆\n\nさらに！\n「あたしンちチャンネル」では\n12/31(木)には年末特別編成企画…！\n\n━━━━*＼頑張る受験生のみんな／*━━━━\n 年末くらい、あたしンち見てゆっくりしよっ\n━━━━━━━━━━━━━━━━━━━━━\n\nを実施予定‼️\n受験生のみんな、ABEMAと一緒に息抜きしよう☕\n\n放送をお楽しみに👀\n\n@atashinchimovie"
+    },
     {
       "id": "sha256:077cf06d9b71530e",
       "type": "news",
@@ -3367,40 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "不登校になって、1年。\n\n勉強の時間も取れるようになってきた。\n5分が10分、15分になった。\nこのまま行けば遅れを取り戻せそう。\nうまく行けば、学校に戻れると思ってた。\n勉強が始まると、決まって違う話をしてくる。\nお気に入りの『あたしンち』の漫画本を見せてくる。\n「今はちがうよ」\n「でもおもしろいから」\n「いい加減にしなよ！！」\n\nそう僕が伝えると、娘は何も言わなくなって下を向いたまま\n２日後。ぼくから声をかけた。\n「この前、なんでやめたかわかる？」\n「父ちゃんは君に勉強して遅れを取り戻して欲しいんだよ」って伝えた。\nじっと目の前にある漫画を見ながら長女がぽつりと言った。\nその理由に、ぼくは息をのんだ\n「"
-    },
-    {
-      "id": "sha256:7d49ab0b4ea62f56",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@atashinchi_new",
-      "title": "ぴったりの水の量をはかるユズヒコ。\n\nあたしンち×ミツカンコラボ動画「ゆず香るふわとろかきたまうどん」編😊\n\nhttps://t.co/swdmdZ90NT h",
-      "url": "https://x.com/atashinchi_new/status/2126526498362511492",
-      "collected_at": "2026-11-28T05:33:00.917085+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "ぴったりの水の量をはかるユズヒコ。\n\nあたしンち×ミツカンコラボ動画「ゆず香るふわとろかきたまうどん」編😊\n\nhttps://t.co/swdmdZ90NT https://t.co/uClr74hbF7"
-    },
-    {
-      "id": "sha256:0288323aa6cac5f9",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@atashinchi_new",
-      "title": "ブラックフライデーって何？ https://t.co/JLYPbJY2td",
-      "url": "https://x.com/atashinchi_new/status/2126220576960512341",
-      "collected_at": "2026-11-27T15:50:38.663067+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "ブラックフライデーって何？ https://t.co/JLYPbJY2td"
     }
   ]
 }
