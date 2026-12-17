@@ -2276,5 +2276,39 @@
     "release_date": null,
     "purchase_url": null,
     "raw_snippet": "【無料】『あたしンちNEXT』の新エピソードが2027年1月1日よりABEMAにて配信。原作から選りすぐったエピソードをアニメ化\nhttps://t.co/RCDOHnRMAg\n\n大晦日には、年末の特別編成企画「頑張る受験生のみんな　年末くらい、あたしンち見てゆっくりしよっ」も実施予定 https://t.co/jHkMiADmUk"
+  },
+  {
+    "id": "sha256:fcfe4f45e8720621",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@atashinchi_new",
+    "title": "なにかすごい記念日だったみたい😊これからも母ぬをよろしくね😊",
+    "url": "https://x.com/atashinchi_new/status/2133396768113172560",
+    "collected_at": "2026-12-17T03:55:52.118380+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "なにかすごい記念日だったみたい😊これからも母ぬをよろしくね😊"
+  },
+  {
+    "id": "sha256:de8d29e055a13316",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@v24zzz(X検索: あたしンち)",
+    "title": "『あたしンちNEXT』の新エピソード、2027年1月1日18時からABEMAで無料配信らしい。大晦日の12月31日には年末特別編成もあるんだって。元日からタチバ",
+    "url": "https://x.com/v24zzz/status/2133352985501852147",
+    "collected_at": "2026-12-17T03:55:52.118380+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "『あたしンちNEXT』の新エピソード、2027年1月1日18時からABEMAで無料配信らしい。大晦日の12月31日には年末特別編成もあるんだって。元日からタチバナ家の日常が見られるの、いいね。"
   }
 ]

@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-16T20:36:14.824747+00:00",
+  "generated_at": "2026-12-17T03:55:52.118380+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:fcfe4f45e8720621",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@atashinchi_new",
+      "title": "なにかすごい記念日だったみたい😊これからも母ぬをよろしくね😊",
+      "url": "https://x.com/atashinchi_new/status/2133396768113172560",
+      "collected_at": "2026-12-17T03:55:52.118380+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "なにかすごい記念日だったみたい😊これからも母ぬをよろしくね😊"
+    },
+    {
+      "id": "sha256:de8d29e055a13316",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@v24zzz(X検索: あたしンち)",
+      "title": "『あたしンちNEXT』の新エピソード、2027年1月1日18時からABEMAで無料配信らしい。大晦日の12月31日には年末特別編成もあるんだって。元日からタチバ",
+      "url": "https://x.com/v24zzz/status/2133352985501852147",
+      "collected_at": "2026-12-17T03:55:52.118380+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "『あたしンちNEXT』の新エピソード、2027年1月1日18時からABEMAで無料配信らしい。大晦日の12月31日には年末特別編成もあるんだって。元日からタチバナ家の日常が見られるの、いいね。"
+    },
     {
       "id": "sha256:b8ab944528a9f250",
       "type": "news",
@@ -3367,40 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "🏠あたしンち総選挙2025🌹\n＼＼＼ 🎊結果発表🎊／／／\n\n🥈母 https://t.co/LZD5xvt9T7"
-    },
-    {
-      "id": "sha256:4ce98b51e62c7f91",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@madaomoshiroi(X検索: あたしンち)",
-      "title": "あたしンちでメンチカツが実写だったシーンまだ面白い https://t.co/NEpjQB7EG2",
-      "url": "https://x.com/madaomoshiroi/status/1792178939278086327",
-      "collected_at": "2026-11-29T14:45:50.015641+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "あたしンちでメンチカツが実写だったシーンまだ面白い https://t.co/NEpjQB7EG2"
-    },
-    {
-      "id": "sha256:d53e14955d408b9a",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@namagomi0o0(X検索: あたしンち)",
-      "title": "あたしンちは中盤辺りから面白くなるんだよなぁ🥴",
-      "url": "https://x.com/namagomi0o0/status/2126519580155871621",
-      "collected_at": "2026-11-29T14:45:50.015641+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "あたしンちは中盤辺りから面白くなるんだよなぁ🥴"
     }
   ]
 }
