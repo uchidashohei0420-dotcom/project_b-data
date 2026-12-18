@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-17T12:05:39.888299+00:00",
+  "generated_at": "2026-12-18T03:15:12.438473+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:cc4e13de116bb941",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@mi_kki777(X検索: あたしンち)",
+      "title": "@hii_328 RTから失礼します。\nあたしンち懐かしいです〜！\n同じ話に氷帝もでてました（笑） https://t.co/YBgHraSjc0",
+      "url": "https://x.com/mi_kki777/status/930764239752404992",
+      "collected_at": "2026-12-18T03:15:12.438473+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "@hii_328 RTから失礼します。\nあたしンち懐かしいです〜！\n同じ話に氷帝もでてました（笑） https://t.co/YBgHraSjc0"
+    },
     {
       "id": "sha256:86dd686cab3844a5",
       "type": "news",
@@ -3384,23 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "これからここを、あたしンちにします。 https://t.co/oyUoeBajcB"
-    },
-    {
-      "id": "sha256:fc65d0bad2facbf2",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@anna___mann(X検索: あたしンち)",
-      "title": "あたしンちの、メンチカツだけが実写だった謎の回を見ている。 https://t.co/hsaakQU39O",
-      "url": "https://x.com/anna___mann/status/1608005154091024388",
-      "collected_at": "2026-11-29T14:45:50.015641+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "あたしンちの、メンチカツだけが実写だった謎の回を見ている。 https://t.co/hsaakQU39O"
     }
   ]
 }
