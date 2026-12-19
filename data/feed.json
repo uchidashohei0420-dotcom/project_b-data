@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-19T11:14:19.350423+00:00",
+  "generated_at": "2026-12-19T16:15:59.965763+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:dcee8768a17b526f",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@tete147298(X検索: あたしンち)",
+      "title": "あたしンち見てたら急にSEED発現してこわい https://t.co/iz6VoZwHMZ",
+      "url": "https://x.com/tete147298/status/1990685854382330353",
+      "collected_at": "2026-12-19T16:15:59.965763+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "あたしンち見てたら急にSEED発現してこわい https://t.co/iz6VoZwHMZ"
+    },
     {
       "id": "sha256:9c2483f58383bd98",
       "type": "news",
@@ -3384,23 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "☺️🎵"
-    },
-    {
-      "id": "sha256:60d4c7a0a6363791",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@atashinchi_new",
-      "title": "😊😊",
-      "url": "https://x.com/atashinchi_new/status/2126949897442406708",
-      "collected_at": "2026-11-29T14:45:50.015641+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "😊😊"
     }
   ]
 }
