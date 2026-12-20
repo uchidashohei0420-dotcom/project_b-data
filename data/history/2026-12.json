@@ -2939,5 +2939,39 @@
     "release_date": null,
     "purchase_url": null,
     "raw_snippet": "あたしンち見てたら急にSEED発現してこわい https://t.co/iz6VoZwHMZ"
+  },
+  {
+    "id": "sha256:29a754e72ec5841e",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@syobo_yatiko(X検索: あたしンち)",
+    "title": "あたしンち\nめちゃくちゃ美味しそうな作画だなぁと思ったら\n京都アニメーションが担当してた回か https://t.co/Se6M2EKhW7",
+    "url": "https://x.com/syobo_yatiko/status/2073357786067689534",
+    "collected_at": "2026-12-20T02:52:52.628819+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "あたしンち\nめちゃくちゃ美味しそうな作画だなぁと思ったら\n京都アニメーションが担当してた回か https://t.co/Se6M2EKhW7"
+  },
+  {
+    "id": "sha256:b3adb640e51d843a",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@mochimochi14141(X検索: あたしンち)",
+    "title": "あたしンちのキーホルダーめっちゃかわいい🩷母も欲しいな〜☀️\n#あたしンち https://t.co/rbyGEVCS6o",
+    "url": "https://x.com/mochimochi14141/status/2133155697328337396",
+    "collected_at": "2026-12-20T02:52:52.628819+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "あたしンちのキーホルダーめっちゃかわいい🩷母も欲しいな〜☀️\n#あたしンち https://t.co/rbyGEVCS6o"
   }
 ]
