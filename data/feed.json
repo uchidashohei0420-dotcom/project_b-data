@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-26T12:08:12.651760+00:00",
+  "generated_at": "2026-12-27T03:28:50.719072+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:2f47b555419ce27e",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@atashinchi_new",
+      "title": "よろしくお願いいたします🙇",
+      "url": "https://x.com/atashinchi_new/status/2137020660941734221",
+      "collected_at": "2026-12-27T03:28:50.719072+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "よろしくお願いいたします🙇"
+    },
+    {
+      "id": "sha256:112c1d667095302d",
+      "type": "news",
+      "source_type": "sns",
+      "source_name": "@g_spotp(X検索: あたしンち)",
+      "title": "あたしンちの水島さんが言ってたやつだ！ https://t.co/NFx9tcrDmd",
+      "url": "https://x.com/g_spotp/status/2136695910306660361",
+      "collected_at": "2026-12-27T03:28:50.719072+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "あたしンちの水島さんが言ってたやつだ！ https://t.co/NFx9tcrDmd"
+    },
     {
       "id": "sha256:67acd51e7e4c6b87",
       "type": "news",
@@ -3367,40 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "ただいまぁー。めっちゃ疲れたので、配信無しで💦💦すいません💦\nガッツリ寝ます！！\n終わってからHANAさんと写真取りました！CDもありがとうございます！現場に日高さんもいらっしゃって、久々に挨拶出来たし、昔一緒にAAAさんとライブやった事話してたら懐かしくてジ〜ンと来た😭 https://t.co/L0GHMCnhQd"
-    },
-    {
-      "id": "sha256:eda2ba42dc6c8d5a",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@tweetssb(X検索: あたしンち)",
-      "title": "ダイソーで買ったこれ、ホントはタオル通してぶら下げるやつなんだけど、傘ひっかけるのにめちゃくちゃいい。あの変な動きしちゃった時の傘ﾊﾟﾀ---ﾝ！って電車で倒す",
-      "url": "https://x.com/tweetssb/status/1314565075823255552",
-      "collected_at": "2026-12-05T14:54:54.157691+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "ダイソーで買ったこれ、ホントはタオル通してぶら下げるやつなんだけど、傘ひっかけるのにめちゃくちゃいい。あの変な動きしちゃった時の傘ﾊﾟﾀ---ﾝ！って電車で倒すやつとかしなくて済むし立ってる時もずっと柄を持ったり引っ掛けたりしとかなくていいし　地味にQOL上がってる https://t.co/Pc3TAvdf8F"
-    },
-    {
-      "id": "sha256:fda670974300ee8f",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@chapikof(X検索: あたしンち)",
-      "title": "妻「今日はたこ焼きパーティ！タコが苦手な子達の為にウィンナーもあるよ！」\n\n長女「私がタコいれる係やりたい！」\n\n僕「パパは生地流し入れる係！」\n\n妻「ママは他",
-      "url": "https://x.com/chapikof/status/1800050904286245115",
-      "collected_at": "2026-12-05T14:54:54.157691+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "妻「今日はたこ焼きパーティ！タコが苦手な子達の為にウィンナーもあるよ！」\n\n長女「私がタコいれる係やりたい！」\n\n僕「パパは生地流し入れる係！」\n\n妻「ママは他の具材いれる係！」\n\n次女「次女はね…次女はぁ……ウィンナーだいちゅき係！！」\n\nウ　ィ　ン　ナ　ー　だ　い　ち　ゅ　き　係"
     }
   ]
 }

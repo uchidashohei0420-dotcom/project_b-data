@@ -4401,5 +4401,39 @@
     "release_date": null,
     "purchase_url": null,
     "raw_snippet": "この時代のケロロの人気やばすぎるな\nなんで藤木や永沢出てるんや\n\nあたしンちより出番多くて\nしんちゃんと同じくらいの割合 https://t.co/5qckVySCAO"
+  },
+  {
+    "id": "sha256:2f47b555419ce27e",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@atashinchi_new",
+    "title": "よろしくお願いいたします🙇",
+    "url": "https://x.com/atashinchi_new/status/2137020660941734221",
+    "collected_at": "2026-12-27T03:28:50.719072+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "よろしくお願いいたします🙇"
+  },
+  {
+    "id": "sha256:112c1d667095302d",
+    "type": "news",
+    "source_type": "sns",
+    "source_name": "@g_spotp(X検索: あたしンち)",
+    "title": "あたしンちの水島さんが言ってたやつだ！ https://t.co/NFx9tcrDmd",
+    "url": "https://x.com/g_spotp/status/2136695910306660361",
+    "collected_at": "2026-12-27T03:28:50.719072+00:00",
+    "description": null,
+    "image_url": null,
+    "event_datetime": null,
+    "location": null,
+    "price_jpy": null,
+    "release_date": null,
+    "purchase_url": null,
+    "raw_snippet": "あたしンちの水島さんが言ってたやつだ！ https://t.co/NFx9tcrDmd"
   }
 ]
