@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-30T13:25:07.152528+00:00",
+  "generated_at": "2026-12-31T04:22:42.792807+00:00",
   "schema_version": 1,
   "items": [
+    {
+      "id": "sha256:7b7df8f0eb734e62",
+      "type": "goods",
+      "source_type": "sns",
+      "source_name": "@I_room_I(X検索: あたしンち)",
+      "title": "韓国限定あたしンちグッズ、なんか色々新たに追加もされてたりして可愛い🥹✨\n顔クッションとか顔収納ボックスやキーキャップキーホルダーもあったり、ちくわのトレーナー",
+      "url": "https://x.com/I_room_I/status/2138229871625281896",
+      "collected_at": "2026-12-31T04:22:42.792807+00:00",
+      "description": null,
+      "image_url": null,
+      "event_datetime": null,
+      "location": null,
+      "price_jpy": null,
+      "release_date": null,
+      "purchase_url": null,
+      "raw_snippet": "韓国限定あたしンちグッズ、なんか色々新たに追加もされてたりして可愛い🥹✨\n顔クッションとか顔収納ボックスやキーキャップキーホルダーもあったり、ちくわのトレーナーもあってツボ🤣\n韓国グッズたくさんあっていいよね🌟\n\n📎https://t.co/RoIWMK1KEj\n\n#あたしンち #グッズ #pr https://t.co/HXWTexpw5o"
+    },
     {
       "id": "sha256:f23ac20fabc3c078",
       "type": "news",
@@ -3384,23 +3401,6 @@
       "release_date": null,
       "purchase_url": null,
       "raw_snippet": "あたしンちのお母さんがファッションセンターしますらで買い物する場面🌹\nしまむらさん、ときどきあたしンちグッズを発売してくださるのですね☺️\n\nAERA 2026.10.5号 あたしンちより https://t.co/it6aTO61x0"
-    },
-    {
-      "id": "sha256:f251f53a5c946575",
-      "type": "news",
-      "source_type": "sns",
-      "source_name": "@kazumihwks(X検索: あたしンち)",
-      "title": "あたしンちキーホルダー届いた〜 https://t.co/S2aieaC4sn",
-      "url": "https://x.com/kazumihwks/status/2130878117271240884",
-      "collected_at": "2026-12-13T10:50:54.007691+00:00",
-      "description": null,
-      "image_url": null,
-      "event_datetime": null,
-      "location": null,
-      "price_jpy": null,
-      "release_date": null,
-      "purchase_url": null,
-      "raw_snippet": "あたしンちキーホルダー届いた〜 https://t.co/S2aieaC4sn"
     }
   ]
 }
