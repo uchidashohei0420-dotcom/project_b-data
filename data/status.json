@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T04:05:12.503632+00:00",
+  "checked_at": "2027-01-02T12:48:38.577344+00:00",
   "sources": {
     "official_keraeiko": {
       "count": 12,
@@ -12,7 +12,7 @@
       "error": null
     },
     "sns_x": {
-      "count": 91,
+      "count": 94,
       "ok": true,
       "error": null
     }
